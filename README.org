@@ -4,7 +4,7 @@ HTTP POST data parser.
 
 |---------+------------------------------------------------|
 | source  | git:https://github.com/fukamachi/http-body.git |
-| commit  | 6c84ce8                                        |
+| commit  | 8937c8a                                        |
 | systems | http-body                                      |
 |---------+------------------------------------------------|
    
